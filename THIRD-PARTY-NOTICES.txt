@@ -1,0 +1,33 @@
+EasyQuickTextPaste third-party notices
+
+This index accompanies the portable Windows x64 build. The project source
+license is in LICENSE. The third-party notices below cover the locked Cargo
+dependencies and the runtime components associated with the Windows GNU target.
+
+Cargo dependencies
+
+third-party/Rust-Crate-Licenses.txt preserves the MIT option for dual-licensed
+crates and the Unicode license for unicode-ident. The entries are labeled with
+their Cargo.lock versions, including build-only proc-macro dependencies.
+
+Rust 1.100.0 standard library
+
+third-party/Rust-1.100.0-COPYRIGHT-library.html is the original copyright and
+license notice supplied with the Rust standard library, including its vendored
+components and exceptions.
+https://github.com/rust-lang/rust/tree/0ef1bc386059596dada8fb65b50425aab2ea637a
+
+Windows GNU target runtime
+
+The self-contained Windows GNU target supplies static MinGW-w64 and GCC
+runtime libraries. The accompanying texts are:
+
+- third-party/MinGW-w64-runtime.txt
+- third-party/GCC-COPYING.RUNTIME
+- third-party/GCC-COPYING3
+
+The MinGW-w64 runtime notice is from the llvm-mingw 20261117 msvcrt x86_64
+distribution. The GCC texts are from the Rust 1.100.0 Windows GNU toolchain.
+llvm-mingw's windres and dlltool are build tools.
+https://doc.rust-lang.org/rustc/platform-support/windows-gnu.html
+https://github.com/mstorsjo/llvm-mingw/releases/tag/20261117

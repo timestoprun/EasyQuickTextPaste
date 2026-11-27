@@ -1,0 +1,11 @@
+/target/
+/.cargo/
+/.rustup/
+/dist/
+/outputs/
+/work/
+*.exe
+*.pdb
+*.zip
+settings.json
+.settings-*.tmp
