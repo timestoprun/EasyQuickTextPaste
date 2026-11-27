@@ -2,26 +2,37 @@
 
 [繁體中文](README.md)
 
-**Paste frequently used text with a keyboard shortcut.** EasyQuickTextPaste is a portable Windows text snippet tool. Save support replies, email sign-offs, or multiline notes as text groups. Press **Ctrl + the tilde key**, pick a group, and paste it where you were typing.
+**Still opening an old email to copy your signature?** EasyQuickTextPaste is a portable Windows text snippet tool. Save your signature, support replies, or form notes once. Next time, press **Ctrl + the tilde key** in the field where you're typing and pick a snippet. Line breaks and blank lines come with it.
 
-- **Keep the line breaks.** Add text groups as needed. Each group keeps its original line breaks and blank lines.
-- **Choose with the keyboard or mouse.** Use number keys for the first nine groups, or use the arrows or mouse to select any group.
-- **Set it up your way.** Change the shortcut, choose English or Traditional Chinese, and decide whether to start the app at Windows sign-in. Text groups are stored locally.
+**[Download the portable ZIP for Windows 11 x64](https://github.com/timestoprun/EasyQuickTextPaste/releases/download/v0.4.0/EasyQuickTextPaste-v0.4.0-Windows-x64.zip)** · [v0.4.0 release candidate notes](https://github.com/timestoprun/EasyQuickTextPaste/releases/tag/v0.4.0)
 
-[Download the v0.4.0 portable ZIP for Windows 11 x64](https://github.com/timestoprun/EasyQuickTextPaste/releases/download/v0.4.0/EasyQuickTextPaste-v0.4.0-Windows-x64.zip). The source is [MIT-licensed](LICENSE) and open to forks, changes, and redistribution.
+## Try it with a support reply
 
-## How to use
+1. Extract the ZIP and run `EasyQuickTextPaste.exe`. Open **Settings** from the app's notification-area icon.
+2. Select **+ Add text group**, paste these two lines into group 1, then select **Save**.
 
-1. Extract the Windows x64 ZIP and run `EasyQuickTextPaste.exe`. Use the app's notification-area icon to open Settings or quit.
-2. In Settings, select **+ Add text group** and enter or paste your text. Add as many groups as needed, then select **Save**.
-3. Put your cursor where the text should go and press **Ctrl plus the tilde key**. On a standard US keyboard, this is the key to the left of `1`. Shift is unnecessary.
-4. Press `1` to `9`, click a group, or select it with the arrow keys and press Enter. Scroll to find groups 10 and above. The picker skips blank groups and keeps all other group numbers. Press Esc to close it.
+   ```text
+   Thanks for getting in touch.
+   Could you send your order number so we can check its status?
+   ```
+
+3. In an email reply, press **Ctrl + the tilde key** (to the left of 1 on a US keyboard, with no Shift), release the keys, then press **1**. Both lines appear at the cursor.
+
+Try saving your signature in group 2 and a form note in group 3. Number keys select groups 1 through 9. For any group, you can click it or use the arrow keys and Enter. The picker skips empty groups and keeps the other group numbers. Press Esc to close it.
+
+## Settings and clipboard
 
 Settings lets you change the shortcut, switch between Traditional Chinese and English, or start the app when you sign in to Windows. If you move the executable with startup enabled, launch it from its new location and save Settings to update the startup path. You can turn off startup from Settings before removing the app.
 
 Settings are stored locally as plain-text JSON at `%LOCALAPPDATA%\QuickTextPaste\settings.json`. Choosing a group replaces the current clipboard contents. If Windows cannot return focus to the original field or the target app runs at a higher privilege level, return to the field and press Ctrl+V to paste manually.
 
 Open **About** from the tray menu to see the version and release date. [Changelog](CHANGELOG.md)
+
+## Share with a teammate
+
+> If you keep typing the same support reply, try EasyQuickTextPaste. Press a shortcut in Windows, pick your saved reply, and paste it with the line breaks intact. Unzip it to get started. Your snippets stay on your computer. [Get EasyQuickTextPaste on GitHub](https://github.com/timestoprun/EasyQuickTextPaste)
+>
+> #Windows #Productivity #OpenSource
 
 ## Build from source
 

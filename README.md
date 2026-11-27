@@ -2,28 +2,37 @@
 
 [English](README.en.md)
 
-**用快捷鍵貼上常用文字。** EasyQuickTextPaste 是一款 Windows 免安裝工具。把每天要用的客服回覆、郵件結尾或多行表單備註存成文字組，要用時按 **Ctrl＋波浪號鍵** 叫出選單，選中一組便能貼回正在編輯的欄位。
+**回信時，還要翻舊郵件找簽名檔嗎？** EasyQuickTextPaste 是 Windows 免安裝的常用文字貼上工具。把簽名、客服回覆或表單備註存一次，以後在輸入欄按 **Ctrl＋波浪號鍵**，選一組就能貼上整段，連空行也會保留。
 
-EasyQuickTextPaste is a portable Windows text snippet tool for pasting saved multiline text with a keyboard shortcut.
+**[下載 Windows 11 x64 免安裝 ZIP](https://github.com/timestoprun/EasyQuickTextPaste/releases/download/v0.4.0/EasyQuickTextPaste-v0.4.0-Windows-x64.zip)** · [v0.4.0 候選版說明](https://github.com/timestoprun/EasyQuickTextPaste/releases/tag/v0.4.0)
 
-- **可以存多行。** 依需要新增文字組，保存原本的換行和空行。
-- **鍵盤就能完成。** 前九組可按數字鍵直選，所有組都能用滑鼠或方向鍵選取。
-- **依習慣設定。** 支援繁中與英文、自訂快捷鍵，以及選擇是否在登入 Windows 時自動啟動。文字組儲存在本機。
+## 試貼第一段客服回覆
 
-使用 Windows 11 x64，可[下載 v0.4.0 免安裝 ZIP](https://github.com/timestoprun/EasyQuickTextPaste/releases/download/v0.4.0/EasyQuickTextPaste-v0.4.0-Windows-x64.zip) 直接試用。原始碼採 [MIT 授權](LICENSE)，歡迎 fork、修改與分享。
+1. 解壓縮 ZIP，執行 `EasyQuickTextPaste.exe`。在工作列通知區打開工具圖示的選單，選「設定」。
+2. 按「＋ 新增文字組」，把下面兩行存成第 1 組，按「儲存」。
 
-## 使用方式
+   ```text
+   您好，已收到您的來信。
+   請提供訂單編號，方便我們查詢進度。
+   ```
 
-1. 解壓 Windows x64 版 ZIP，執行 `EasyQuickTextPaste.exe`。設定和結束功能都在工作列通知區的工具圖示選單。
-2. 開啟「設定」，按「＋ 新增文字組」輸入或貼入文字，可依需求增加多組。按「儲存」套用。
-3. 把游標放到要貼上的欄位，按 **Ctrl＋波浪號鍵**。在一般美式鍵盤上是數字 1 左側的按鍵，免按 Shift。
-4. 按 `1`～`9`、點選文字組，或用方向鍵選取後按 Enter。第 10 組起可捲動點選。空白組會略過，其他編號照原順序保留。按 Esc 可關閉選單。
+3. 在郵件回覆欄按 **Ctrl＋波浪號鍵**（一般美式鍵盤上數字 1 左邊那顆鍵，免按 Shift），放開後按 **1**。兩行回覆就會貼在游標位置。
+
+還可以把簽名檔存成第 2 組、表單備註存成第 3 組。第 1 到 9 組都能按數字鍵選取，所有組都能用滑鼠或方向鍵加 Enter 選取。空白組會略過，其他組號照原順序保留。按 Esc 可關閉選單。
+
+## 設定與剪貼簿
 
 設定內可修改快捷鍵、切換繁體中文或英文，以及啟用登入 Windows 後自動啟動。啟用後若搬動執行檔，從新位置開啟程式並再按一次「儲存」，即可更新自動啟動路徑。移除工具前可先在設定中關閉自動啟動。
 
 設定以純文字 JSON 儲存在 `%LOCALAPPDATA%\QuickTextPaste\settings.json`。選取文字組時會取代目前的剪貼簿內容。若 Windows 無法將焦點交還原欄位或目標程式權限較高，可回到輸入位置後按 Ctrl+V 手動貼上。
 
 在通知區選單開啟「關於」即可查看版本與發行日期。[變更紀錄](CHANGELOG.md)
+
+## 分享給同事
+
+> 如果你每天都在重打同一段客服回覆，可以試試 EasyQuickTextPaste。在 Windows 按快捷鍵選一段，整段回覆就會貼好，換行也在。解壓即可用，文字組存在自己的電腦。[GitHub 介紹與下載](https://github.com/timestoprun/EasyQuickTextPaste)
+>
+> #Windows工具 #工作效率 #開源軟體
 
 ## 從原始碼建置
 
